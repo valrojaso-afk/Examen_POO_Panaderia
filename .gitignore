@@ -37,3 +37,14 @@ Thumbs.db
 hs_err_pid*
 replay_pid*
 
+# Archivos de IntelliJ y Maven
+.idea/
+*.iml
+target/
+
+# Seguridad: Wallet y credenciales de Oracle
+Wallet*/
+*.zip
+*.sso
+*.p12
+
