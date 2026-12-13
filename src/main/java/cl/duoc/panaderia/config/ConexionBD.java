@@ -7,9 +7,9 @@ import java.sql.SQLException;
 public class ConexionBD {
 
     private static final String USUARIO = "ADMIN";
-    private static final String CLAVE = "Duoc2026#123";
-    private static final String SERVICIO = "oraclepoo_low";
-    private static final String WALLET = "D:/Biblioteca_Aurora_Base/Wallet_OraclePOO";
+    private static final String CLAVE = "Santi.2015";
+    private static final String SERVICIO = "bdpoo_low";
+    private static final String WALLET = "C:/Users/Usuario/IdeaProjects/Examen_POO_Panaderia/Wallet_BDPOO (1)";
 
 
     public static Connection conectar() throws SQLException {
