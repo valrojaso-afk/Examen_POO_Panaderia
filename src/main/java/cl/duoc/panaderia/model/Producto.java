@@ -77,5 +77,7 @@ public abstract class Producto {
 
     public abstract double calcularPrecioFinal();
 
+    public abstract boolean isDisponibleDelivery();
+
 
 }

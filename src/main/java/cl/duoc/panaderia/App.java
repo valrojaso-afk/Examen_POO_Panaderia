@@ -11,7 +11,7 @@ public class App extends Application {
     public void start(Stage stage) throws Exception {
         FXMLLoader loader = new FXMLLoader(App.class.getResource("view/main-view.fxml"));
         Scene scene = new Scene(loader.load());
-        stage.setTitle("Armonía — Arriendo de instrumentos");
+        stage.setTitle("Panaderia J&V");
         stage.setScene(scene);
         stage.show();
 

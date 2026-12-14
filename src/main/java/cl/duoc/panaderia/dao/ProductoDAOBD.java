@@ -59,6 +59,7 @@ public class ProductoDAOBD implements ProductoDAO {
             }
             return productos;
         }catch (SQLException e){
+            e.printStackTrace();
             throw new PersistenciaException("Error al intentar obtener la lista de productos ",e);
         }
     }

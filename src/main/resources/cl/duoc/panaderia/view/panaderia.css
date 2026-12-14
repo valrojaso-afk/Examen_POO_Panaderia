@@ -1,0 +1,62 @@
+.root {
+    -fx-background-color: #FDF8F2;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.header-panel {
+    -fx-background-color: #6F4E37;
+    -fx-padding: 16 24 16 24;
+}
+
+.titulo-principal {
+    -fx-text-fill: #FFF8EE;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #E6CCB2;
+    -fx-font-size: 12px;
+}
+
+.btn-primario {
+    -fx-background-color: #C87D32;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-primario:hover {
+    -fx-background-color: #A86522;
+}
+
+.btn-secundario {
+    -fx-background-color: #E6CCB2;
+    -fx-text-fill: #4A321F;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-peligro {
+    -fx-background-color: #B84A39;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #D9C3B0;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header {
+    -fx-background-color: #EFE2D3;
+    -fx-font-weight: bold;
+}

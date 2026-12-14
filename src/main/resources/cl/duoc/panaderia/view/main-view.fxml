@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="540.0" prefWidth="920.0" stylesheets="@panaderia.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.panaderia.controller.MainController">
+    <top>
+        <VBox styleClass="header-panel" spacing="4.0">
+            <Label styleClass="titulo-principal" text="Panadería La Espiga Dorada — Catálogo de Productos" />
+            <Label styleClass="subtitulo" text="Gestión de inventario de Panes y Pasteles" />
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="12.0">
+            <padding>
+                <Insets bottom="16.0" left="24.0" right="24.0" top="16.0" />
+            </padding>
+            <HBox alignment="CENTER_LEFT" spacing="12.0">
+                <Label text="Buscar:" style="-fx-font-weight: bold; -fx-text-fill: #4A321F;" />
+                <TextField fx:id="txtBuscar" prefWidth="280.0" promptText="Filtrar por código, nombre o categoría..." />
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#onNuevo" styleClass="btn-primario" text="+ Nuevo Producto" />
+                <Button onAction="#onEditar" styleClass="btn-secundario" text="Editar" />
+                <Button onAction="#onEliminar" styleClass="btn-peligro" text="Eliminar" />
+            </HBox>
+            <TableView fx:id="tablaProductos" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="colCodigo" prefWidth="95.0" text="Código" />
+                    <TableColumn fx:id="colTipo" prefWidth="80.0" text="Tipo" />
+                    <TableColumn fx:id="colNombre" prefWidth="180.0" text="Nombre" />
+                    <TableColumn fx:id="colCategoria" prefWidth="160.0" text="Categoría" />
+                    <TableColumn fx:id="colEstado" prefWidth="120.0" text="Estado" />
+                    <TableColumn fx:id="colStock" prefWidth="70.0" text="Stock" />
+                    <TableColumn fx:id="colPrecioFinal" prefWidth="110.0" text="Precio Final" />
+                    <TableColumn fx:id="colDelivery" prefWidth="80.0" text="Delivery" />
+                </columns>
+            </TableView>
+        </VBox>
+    </center>
+</BorderPane>

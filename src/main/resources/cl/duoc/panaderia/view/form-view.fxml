@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox prefWidth="440.0" spacing="12.0" stylesheets="@panaderia.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.panaderia.controller.FormController">
+
+    <padding>
+        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+    </padding>
+    <Label fx:id="lblTituloForm" style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #6F4E37;" text="Nuevo Producto" />
+
+    <GridPane hgap="12.0" vgap="10.0">
+        <columnConstraints>
+            <ColumnConstraints prefWidth="130.0" />
+            <ColumnConstraints prefWidth="250.0" />
+        </columnConstraints>
+
+        <Label text="Tipo de Producto:" GridPane.rowIndex="0" />
+        <ComboBox fx:id="cmbTipo" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Código (PAN/PAS-000):" GridPane.rowIndex="1" />
+        <TextField fx:id="txtCodigo" promptText="Ej: PAN-105" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Nombre:" GridPane.rowIndex="2" />
+        <TextField fx:id="txtNombre" promptText="Ej: Hallulla Amasada" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Categoría:" GridPane.rowIndex="3" />
+        <ComboBox fx:id="cmbCategoria" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Estado:" GridPane.rowIndex="4" />
+        <ComboBox fx:id="cmbEstado" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+        <Label text="Precio Base ($):" GridPane.rowIndex="5" />
+        <TextField fx:id="txtPrecioBase" promptText="Ej: 1500" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+        <Label text="Stock:" GridPane.rowIndex="6" />
+        <TextField fx:id="txtStock" promptText="Ej: 20" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+
+        <!-- Campos propios de PAN -->
+        <Label fx:id="lblPeso" text="Peso (Kg):" GridPane.rowIndex="7" />
+        <TextField fx:id="txtPeso" promptText="Ej: 0.5" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+
+        <Label fx:id="lblIndustrial" text="Producción:" GridPane.rowIndex="8" />
+        <CheckBox fx:id="chkIndustrial" text="Es producto industrial (+15%)" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+
+        <!-- Campos propios de PASTEL -->
+        <Label fx:id="lblPorcion" text="Porciones:" GridPane.rowIndex="9" />
+        <ComboBox fx:id="cmbPorcion" prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="9" />
+
+        <Label fx:id="lblHorneado" text="Preparación:" GridPane.rowIndex="10" />
+        <CheckBox fx:id="chkHorneado" text="Requiere horneado (+20%)" GridPane.columnIndex="1" GridPane.rowIndex="10" />
+    </GridPane>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10.0">
+        <padding><Insets top="10.0" /></padding>
+        <Button onAction="#onCancelar" styleClass="btn-secundario" text="Cancelar" />
+        <Button onAction="#onGuardar" styleClass="btn-primario" text="Guardar" />
+    </HBox>
+</VBox>
+
